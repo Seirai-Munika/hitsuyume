@@ -212,7 +212,7 @@ function restartQuiz() {
 async function copyShareMessage() {
     if (!currentResultData) return;
 
-    const shareText = `【未（ひつじ）の初夢占い】\nあけましておめでとうございます！\n私の今年の運勢は「${currentResultData.rank}（${currentResultData.title}）」でした！\nラッキーアイテム：${currentResultData.item}\n\n今年も素敵な一年になりますように✨`;
+    const shareText = `【未の初夢占い】\nあけましておめでとうございます！\n私の今年の運勢は「${currentResultData.rank}（${currentResultData.title}）」でした！\nラッキーアイテム：${currentResultData.item}\n\n今年も素敵な一年になりますように✨`;
 
     try {
         if (navigator.clipboard && window.isSecureContext) {
