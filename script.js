@@ -212,7 +212,7 @@ function restartQuiz() {
 async function copyShareMessage() {
     if (!currentResultData) return;
 
-    const shareText = `【未の初夢占い】\nあけましておめでとうございます！\n私の今年の運勢は「${currentResultData.rank}（${currentResultData.title}）」でした！\nラッキーアイテム：${currentResultData.item}\n\n今年も素敵な一年になりますように✨`;
+    const shareText = `あけましておめでとうございます！\n私の今年の運勢は「${currentResultData.rank}（${currentResultData.title}）」でした！\n今年も素敵な一年になりますように✨\n\n【未の初夢占い】\nhttps://seirai-munika.github.io/hitsuyume`;
 
     try {
         if (navigator.clipboard && window.isSecureContext) {
