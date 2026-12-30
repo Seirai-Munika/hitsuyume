@@ -7,5 +7,5 @@ Geminiで作成した運勢占いのWEBアプリです。
 - Javascript
 
 ## 使用方法
-こちらから使用できます
+こちらから使用できます→
 [未（ひつじ）の初夢占い](https://seirai-munika.github.io/hitsuyume/)
